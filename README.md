@@ -10,12 +10,12 @@
 
 ## 科研项目
 
-### BlindSpot-TS · 健康时序 Agent 评测
+### [BlindSpot-TS · 健康时序 Agent 评测](https://github.com/sh1ro676/BlindSpot-TS) · [项目仓库（私有，需访问权限）](https://github.com/sh1ro676/BlindSpot-TS)
 **第一作者 · ICML 在投**
 
 如果模型反复把同一段房颤信号判为正常，仅靠答案分歧就很难发现这类错误。我构建了面向前沿大模型的健康时序评测基准，并提出 LLM 复核方法，研究在复核名额有限时，如何优先找出被反复漏判的样本。
 
-### CGN · 法律 Agent 的结构化记忆
+### [CGN · 法律 Agent 的结构化记忆](https://github.com/sh1ro676/legal-memory-verifier) · [项目仓库（私有，需访问权限）](https://github.com/sh1ro676/legal-memory-verifier)
 **第一作者 · EI 核心期刊已录用**
 
 同案被告的分工可能不同，怎样避免把一条经验套用到所有人身上？我提出 CGN，把经验写成包含适用条件和例外的记忆笔记，让 Agent 逐人核对事实。评测时同时考察整体准确率，以及模型能否区分同案中不同被告的角色。
